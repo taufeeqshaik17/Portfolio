@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taufeeq Shaik | Digital Portfolio</title>
+    <!-- Inter Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --bg: #020617;
+            --card-bg: rgba(255, 255, 255, 0.03);
+            --border: rgba(255, 255, 255, 0.1);
+            --primary: #60a5fa;
+            --secondary: #c084fc;
+            --accent: #fb7185;
+            --text-main: #f8fafc;
+            --text-dim: #94a3b8;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background: radial-gradient(circle at 20% 30%, #1e1b4b 0%, #0f172a 50%, var(--bg) 100%);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        /* Glassmorphism Card Style */
+        .glass-card {
+            background: var(--card-bg);
+            backdrop-filter: blur(12px);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            transition: all 0.3s ease;
+        }
+
+        .glass-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(59, 130, 246, 0.1);
+        }
+
+        /* Hero Section */
+        header {
+            text-align: center;
+            padding: 100px 0 50px;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .status-badge {
+            display: inline-block;
+            background: rgba(16, 185, 129, 0.1);
+            color: #10b981;
+            padding: 6px 16px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 800;
+            background: linear-gradient(135deg, var(--primary), var(--secondary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+            letter-spacing: -2px;
+        }
+
+        .subtitle {
+            color: var(--text-dim);
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Quick Info Grid */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 4rem;
+        }
+
+        .info-item h3 { color: var(--primary); font-size: 0.9rem; text-transform: uppercase; margin-bottom: 0.5rem; }
+        .info-item p { font-weight: 600; font-size: 1.1rem; }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+        }
+
+        h2 {
+            font-size: 2rem;
+            margin-bottom: 2rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        /* Project Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 4px 12px;
+            border-radius: 8px;
+            font-size: 0.75rem;
+            margin-top: 1rem;
+            margin-right: 5px;
+            border: 1px solid var(--border);
+        }
+
+        /* Certificates */
+        .cert-list {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .cert-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 1.2rem;
+            border-left: 4px solid var(--primary);
+        }
+
+        .cert-item i { color: var(--primary); font-size: 1.2rem; }
+
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container { padding: 1rem; }
+            h1 { font-size: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- Hero -->
+        <header>
+            <div class="status-badge">🟢 Available for Engineering Projects</div>
+            <h1>Taufeeq Shaik</h1>
+            <p class="subtitle">Electronics & Telecommunication Engineer specialized in IoT, Embedded Systems, and AI-driven solutions.</p>
+            
+            <div class="info-grid">
+                <div class="glass-card info-item">
+                    <h3>University</h3>
+                    <p>MIT AOE, Alandi</p>
+                    <small style="color: var(--text-dim)">PRN 147 • B.Tech ENTC</small>
+                </div>
+                <div class="glass-card info-item">
+                    <h3>Specialization</h3>
+                    <p>IoT & AI Automation</p>
+                    <small style="color: var(--text-dim)">Anthropic Certified</small>
+                </div>
+                <div class="glass-card info-item">
+                    <h3>Location</h3>
+                    <p>Pune, Maharashtra</p>
+                    <small style="color: var(--text-dim)">India</small>
+                </div>
+            </div>
+        </header>
+
+        <!-- Projects -->
+        <section id="projects">
+            <h2><i class="fa-solid fa-rocket"></i> Featured Projects</h2>
+            <div class="project-grid">
+                <div class="glass-card">
+                    <h3 style="color: var(--primary)">Heartbeat Music Generator</h3>
+                    <p style="color: var(--text-dim); margin-top: 10px;">A bio-signal IoT system using ESP32 and MAX30100 to translate real-time pulse data into melodic harmonies.</p>
+                    <div class="tags">
+                        <span class="tag">ESP32</span>
+                        <span class="tag">C++</span>
+                        <span class="tag">Signal Processing</span>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="color: var(--secondary)">Medical Assistance App</h3>
+                    <p style="color: var(--text-dim); margin-top: 10px;">A specialized application connecting bedridden patients with qualified nursing services efficiently.</p>
+                    <div class="tags">
+                        <span class="tag">UI/UX</span>
+                        <span class="tag">Mobile Design</span>
+                        <span class="tag">Healthcare</span>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 style="color: var(--accent)">Smart Traffic System</h3>
+                    <p style="color: var(--text-dim); margin-top: 10px;">IoT urban management simulation optimized for emergency vehicle priority using Tinkercad logic.</p>
+                    <div class="tags">
+                        <span class="tag">Tinkercad</span>
+                        <span class="tag">IoT</span>
+                        <span class="tag">Digital Logic</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certificates -->
+        <section id="certificates">
+            <h2><i class="fa-solid fa-award"></i> AI Certifications (Anthropic)</h2>
+            <div class="cert-list">
+                <div class="glass-card cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <p style="font-weight: 600;">AI Fluency: Framework & Foundations</p>
+                        <small style="color: var(--text-dim)">Anthropic • UCC • Ringling College</small>
+                    </div>
+                </div>
+                <div class="glass-card cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <p style="font-weight: 600;">Claude 101: Prompting & Logic</p>
+                        <small style="color: var(--text-dim)">Anthropic Official Training</small>
+                    </div>
+                </div>
+                <div class="glass-card cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <p style="font-weight: 600;">AI Fluency for Students</p>
+                        <small style="color: var(--text-dim)">Higher Education Authority (HEA)</small>
+                    </div>
+                </div>
+                <div class="glass-card cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <p style="font-weight: 600;">AI Fluency for Nonprofits</p>
+                        <small style="color: var(--text-dim)">GivingTuesday Collaboration</small>
+                    </div>
+                </div>
+                <div class="glass-card cert-item">
+                    <i class="fa-solid fa-certificate"></i>
+                    <div>
+                        <p style="font-weight: 600;">Introduction to Claude Cowork</p>
+                        <small style="color: var(--text-dim)">Anthropic Workflow Integration</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section style="text-align: center; padding-bottom: 100px;">
+            <div class="glass-card" style="max-width: 600px; margin: 0 auto;">
+                <h2>Let's Collaborate</h2>
+                <p style="color: var(--text-dim); margin-bottom: 1.5rem;">I'm currently seeking internships in the IoT and AI domain.</p>
+                <p style="font-size: 1.2rem; font-weight: 600; color: var(--primary);">taufeeqshaik17@gmail.com</p>
+            </div>
+        </section>
+
+        <footer style="text-align: center; padding: 2rem; color: var(--text-dim); font-size: 0.8rem; letter-spacing: 1px;">
+            DESIGNED BY TAUFEEQ SHAIK • PRN 147
+        </footer>
+    </div>
+
+</body>
+</html>
